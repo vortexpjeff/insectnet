@@ -37,6 +37,6 @@
     "research_noncommercial_windows": 1960
   },
   "schema_version": 1,
-  "source_repository": "https://github.com/vortexpjeff/insectnet-perch2",
+  "source_repository": "https://github.com/vortexpjeff/insectnet",
   "source_tag": "insectnet-research-0.3.0-perch2"
 }

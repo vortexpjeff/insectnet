@@ -13,11 +13,11 @@ tags:
   - non-commercial
 ---
 
-# InsectNet Research 0.3.0 — Perch 2
+# InsectNet Research 0.3.0
 
 A provenance-locked binary `insect_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings.
 
-This repository contains only the Perch 2 InsectNet lineage. The preserved BirdNET-logit InsectNet v0.1 model is a distinct project at [vortexpjeff/insectnet](https://github.com/vortexpjeff/insectnet) and is not an ancestor bundle, embedding source, or runtime dependency of this model.
+This repository contains only the InsectNet model family. The preserved BirdNET-logit InsectNet v0.1 model is a distinct project at [vortexpjeff/insectnet-legacy](https://github.com/vortexpjeff/insectnet-legacy) and is not an ancestor bundle, embedding source, or runtime dependency of this model.
 
 > **Status: public noncommercial research artifact; these exact checked JSON/NPZ bytes are privately deployed as a review-only field head.** A threshold crossing selects audio for human review. It is not a calibrated probability or a confirmed biological observation.
 
@@ -127,8 +127,8 @@ The training matrix includes public permissive and noncommercial research lanes.
 
 ## Source
 
-- Source registry and tests: [https://github.com/vortexpjeff/insectnet-perch2](https://github.com/vortexpjeff/insectnet-perch2)
-- Tagged release tree: [insectnet-research-0.3.0-perch2](https://github.com/vortexpjeff/insectnet-perch2/tree/insectnet-research-0.3.0-perch2)
+- Source registry and tests: [https://github.com/vortexpjeff/insectnet](https://github.com/vortexpjeff/insectnet)
+- Tagged release tree: [insectnet-research-0.3.0-perch2](https://github.com/vortexpjeff/insectnet/tree/insectnet-research-0.3.0-perch2)
 - Older public research ancestor: [TheVortexProject/insectnet-research-0.2.0-perch2](https://huggingface.co/TheVortexProject/insectnet-research-0.2.0-perch2)
 ## Load the checked deployed bundle
 

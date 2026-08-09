@@ -10,7 +10,7 @@ tags:
   - research
 ---
 
-# InsectNet Research 0.2.0 — Perch 2
+# InsectNet Research 0.2.0
 
 A deterministically built research classifier for broad insect presence, cicadas, and
 Orthoptera, fitted on frozen 1,536-dimensional Google Perch 2 embeddings. Exact row-level
@@ -27,7 +27,7 @@ training manifests are retained privately rather than redistributed.
 
 Since July 2026, a later JSON/NPZ successor from the InsectNet research family has operated as a conservative review-only head in the private field site's shared Perch 2 listener. That successor is `insectnet-dev2-field-probe`, bundle ID `ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f`, with field review threshold `0.9995`. Its exact checked bundle is now published as [InsectNet Research 0.3.0](https://huggingface.co/TheVortexProject/insectnet-research-0.3.0-perch2).
 
-The successor is a distinct artifact; it is not this joblib under another name. Its threshold crossings remain unconfirmed model assertions. Deployment does not transfer field-validation claims to this frozen public candidate. See the [living deployment contract](https://github.com/vortexpjeff/insectnet-perch2#release-identity).
+The successor is a distinct artifact; it is not this joblib under another name. Its threshold crossings remain unconfirmed model assertions. Deployment does not transfer field-validation claims to this frozen public candidate. See the [living deployment contract](https://github.com/vortexpjeff/insectnet#release-identity).
 
 ## Outputs
 
@@ -168,4 +168,4 @@ retained private manifests and source audio.
 
 ## Git source
 
-This historical Perch 2 artifact belongs to the [InsectNet Perch 2 repository](https://github.com/vortexpjeff/insectnet-perch2); it is not part of the legacy BirdNET-logit InsectNet repository.
+This historical Perch 2 artifact belongs to the [InsectNet repository](https://github.com/vortexpjeff/insectnet); it is not part of the legacy BirdNET-logit [InsectNet repository](https://github.com/vortexpjeff/insectnet-legacy).

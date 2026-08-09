@@ -56,16 +56,19 @@ def test_active_bundle_identity_and_feature_contract() -> None:
 def test_repository_boundary_and_cards() -> None:
     metadata = json.loads((ROOT / 'REPOSITORY.json').read_text(encoding='utf-8'))
     mirror = json.loads((ROOT / 'HUB_MIRROR.json').read_text(encoding='utf-8'))
-    assert metadata['canonical_repository'] == 'https://github.com/vortexpjeff/insectnet-perch2'
+    assert metadata['canonical_repository'] == 'https://github.com/vortexpjeff/insectnet'
+    assert metadata['distinct_legacy_repository'] == 'https://github.com/vortexpjeff/insectnet-legacy'
     assert metadata['feature_backbone'] == 'Google Perch 2'
     assert metadata['feature_dimension'] == 1536
     assert metadata['birdnet_relationship'] == 'separate_not_feature_source'
+    assert metadata['model_family'] == 'InsectNet'
     assert mirror['hub_repository'] == 'TheVortexProject/insectnet-research-0.3.0-perch2'
-    assert mirror['hub_commit'] == 'abc6bdf19dc089edec2eb0b32e3c3292d45a5c68'
+    assert mirror['hub_commit'] == '5b729b14669802510a8cbf53449c86fef874db27'
     assert mirror['verified_bundle_id'] == 'ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f'
-    assert mirror['hub_readme_sha256'] == 'c16271324892f32fd8e165df1f24e15b07908def735f35a5a0de8c6fe531ad7a'
+    assert mirror['hub_readme_sha256'] == '31544925934c42dd9b0c8ac6064131a2368f82daddfae7871b9b5d5f337da93e'
     assert sha256(ROOT / 'README.md') == mirror['hub_readme_sha256']
     assert (ROOT / 'README.md').read_bytes() == (ROOT / 'MODEL_CARD.md').read_bytes()
+    assert '# InsectNet Research 0.3.0 — Perch 2' not in (ROOT / 'README.md').read_text(encoding='utf-8')
     text = '\n'.join(
         path.read_text(encoding='utf-8')
         for path in ROOT.rglob('*')
