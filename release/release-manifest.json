@@ -1,0 +1,42 @@
+{
+  "bundle_files": {
+    "model_json_sha256": "cacff9ab9f91686ab30b762dbbeae0030a55354c084a35354bbf6fed572eed5a",
+    "nested_inventory_sha256": "db885a4922b97b82c80031971e9ebb2638a02bd8893f9585cbe9a019db98399b",
+    "weights_npz_sha256": "a57b8eb341cce154d27b5cbcd33100b6abcb4a989e5f5d08d59855dd588c5d58"
+  },
+  "created_at": "2026-08-08T22:48:23.173354-04:00",
+  "custody": {
+    "coordinates_included": false,
+    "exact_deployed_bundle_public": true,
+    "exact_training_manifest_public": false,
+    "perch_weights_included": false,
+    "private_paths_included": false,
+    "source_joblib_public": false,
+    "training_audio_included": false,
+    "uploader_identities_included": false
+  },
+  "hub_repository": "TheVortexProject/insectnet-research-0.3.0-perch2",
+  "model": {
+    "bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
+    "class_name": "insect_present",
+    "feature_dimension": 1536,
+    "field_review_threshold": 0.9995,
+    "logical_dataset_hash": "825c40602fe65611c3bef36c4fc8f7b120913b62a56728b355ccf8f775e178a5",
+    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "research_threshold": 0.85,
+    "runtime_slug": "insectnet-dev2-field-probe",
+    "source_artifact_sha256": "9cd5f753db357220a180ead0d13019d46f69d469898b9a88bfdb12ca38fecf14",
+    "training_manifest_jsonl_sha256": "0904e001b988d03a66c402aee884f7f6a9404240bc7f33c28fc38e2822c650ee"
+  },
+  "release_id": "insectnet-research-0.3.0-perch2",
+  "release_kind": "public_noncommercial_exact_deployed_review_bundle",
+  "rights": {
+    "core_releasable_windows": 4137,
+    "license": "CC BY-NC-SA 4.0",
+    "private_training_windows": 0,
+    "research_noncommercial_windows": 1960
+  },
+  "schema_version": 1,
+  "source_repository": "https://github.com/vortexpjeff/insectnet-perch2",
+  "source_tag": "insectnet-research-0.3.0-perch2"
+}

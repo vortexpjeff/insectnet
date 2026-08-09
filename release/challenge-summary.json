@@ -1,0 +1,52 @@
+{
+  "lanes": {
+    "dog_negative": {
+      "activations": 6,
+      "interpretation": "Locked untouched public dog negative challenge; no threshold tuning.",
+      "samples": 26,
+      "windows_sha256": "a99b6cd822dac4102f7d27af400c001e768dfc75e05866c4cffe3c3249793250"
+    },
+    "frog_activation": {
+      "activations": 1012,
+      "interpretation": "Generic private deployment-domain activation diagnostic; not a public benchmark, an insect-absence set, or threshold-selection evidence.",
+      "samples": 1308,
+      "windows_sha256": "d1b4e4fa00c66668802909c04152b87d370e7632b823356f19068b6df428e3a7"
+    },
+    "oxfordshire_locked_test": {
+      "groups": 36,
+      "interpretation": "Untouched Oxfordshire sites and recorders downloaded only after InsectNet dev2 fitting and threshold freeze; no tuning on these results.",
+      "recording_event_metrics": {
+        "average_precision": 0.9884036245389891,
+        "f1": 0.8980891719745223,
+        "false_negative": 29,
+        "false_positive": 3,
+        "precision": 0.9791666666666666,
+        "predicted_positive": 144,
+        "recall": 0.8294117647058824,
+        "samples": 197,
+        "support": 170,
+        "true_negative": 24,
+        "true_positive": 141
+      },
+      "recordings": 197,
+      "samples": 591,
+      "window_metrics": {
+        "average_precision": 0.9788039730849146,
+        "f1": 0.8309178743961353,
+        "false_negative": 137,
+        "false_positive": 3,
+        "precision": 0.9913544668587896,
+        "predicted_positive": 347,
+        "recall": 0.7151767151767152,
+        "samples": 591,
+        "support": 481,
+        "true_negative": 107,
+        "true_positive": 344
+      },
+      "windows_manifest_sha256": "563a5a049ebd5fc66ef3d9713e5eb3f35d67d2d597197423fc0972d657755eb7"
+    }
+  },
+  "research_threshold": 0.85,
+  "schema_version": 1,
+  "source_artifact_sha256": "9cd5f753db357220a180ead0d13019d46f69d469898b9a88bfdb12ca38fecf14"
+}

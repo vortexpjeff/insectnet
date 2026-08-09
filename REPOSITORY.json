@@ -1,0 +1,16 @@
+{
+  "active_release": "insectnet-research-0.3.0-perch2",
+  "birdnet_relationship": "separate_not_feature_source",
+  "canonical_hugging_face_repository": "TheVortexProject/insectnet-research-0.3.0-perch2",
+  "canonical_repository": "https://github.com/vortexpjeff/insectnet-perch2",
+  "distinct_legacy_feature_source": "BirdNET logits",
+  "distinct_legacy_repository": "https://github.com/vortexpjeff/insectnet",
+  "feature_backbone": "Google Perch 2",
+  "feature_dimension": 1536,
+  "field_runtime_relationship": "independent_head_in_shared_perch2_listener",
+  "historical_releases": [
+    "insectnet-research-0.2.0-perch2"
+  ],
+  "model_family": "InsectNet Perch 2",
+  "schema_version": 1
+}
