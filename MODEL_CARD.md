@@ -52,6 +52,8 @@ The Perch weights are not included. This specialist head cannot score raw wavefo
 
 ## Training sources
 
+Ross-308 source attribution: Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record; DOI `10.34810/DATA3437`.
+
 | Source lane | Rows | Positive | Declared negative | Unknown | Recordings | Groups | Rights lane |
 |---|---:|---:|---:|---:|---:|---:|---|
 | esc50 | 1,960 | 0 | 1,960 | 0 | 1,960 | 1,498 | `research_noncommercial`: 1960 |
