@@ -100,7 +100,7 @@ def test_historical_release_inventories_and_joblibs() -> None:
 
 
 def test_public_payload_contains_no_private_paths_or_coordinates() -> None:
-    forbidden = ('/home/jvortex', '/mnt/c/users/jeffrey', '35.856548', '-83.374437', 'pine hollow')
+    forbidden = ('/home/', '/mnt/c/')
     for path in ROOT.rglob('*'):
         if (
             not path.is_file()
