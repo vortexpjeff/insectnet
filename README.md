@@ -143,3 +143,10 @@ raw_score, review_score = score_embedding(bundle, perch2_embedding)
 ```
 
 The input is one finite 1,536-dimensional Perch 2 embedding. Do not feed BirdNET logits or waveforms directly into this head.
+
+## Continuous field activation telemetry (aggregate)
+
+Snapshot generated `2026-12-16T04:48:44.870214+00:00`; machine-readable excerpt: `release/continuous-activation-report.json`; cross-model report: https://huggingface.co/datasets/TheVortexProject/bioacoustics-public-benchmark
+- **insectnet-dev2-field-probe** — field ledger: 1120.138 h observed, 10.031 threshold-crossing windows/h (threshold 0.9995), 3.797 merged events/h; 1-in-240 random controls: 1055 controls/4.3958 h, 17 crossing windows (3.867 /h); decision-form absent candidates: 2.2681 h, 5.732 crossing items/h (archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR).
+
+Field-ledger activation load is unlabelled operational workload, not a false-positive rate. Random controls are an unbiased 1-in-240 activation sample, not confirmed false positives. Decision-form absent candidates are a candidate-enriched convenience sample; non-target/pre-filled absences may not be independently adjudicated, and this is not continuous-soundscape FPR. Scores are uncalibrated ranking evidence, not probabilities or occurrence claims.

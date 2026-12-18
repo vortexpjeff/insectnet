@@ -158,7 +158,7 @@ fine-tuning or a richer temporal head rather than another threshold-only adjustm
 
 - InsectSet459: `academic-datasets/InsectSet459`, pinned revision documented in provenance
 - ESC-50: Piczak, DOI `10.1145/2733373.2806390`
-- Ross-308: Díaz de Cerio et al., DOI `10.34810/DATA3437`
+- Ross-308: Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record; DOI `10.34810/DATA3437`
 - Perch: Ghani et al., *Global birdsong embeddings enable superior transfer learning for bioacoustic classification* (2023)
 
 Source summaries, retained-private manifest hashes, metrics, and challenge reports are
