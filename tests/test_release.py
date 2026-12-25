@@ -63,7 +63,7 @@ def test_repository_boundary_and_cards() -> None:
     assert metadata['birdnet_relationship'] == 'separate_not_feature_source'
     assert metadata['model_family'] == 'InsectNet'
     assert mirror['hub_repository'] == 'TheVortexProject/insectnet-research-0.4.0-perch2'
-    assert mirror['hub_commit'] == 'a246b9d32da9bdd8d2d3cc672d4baa2af2cea06d'
+    assert mirror['hub_commit'] == 'd7a89a95cab95a5d4404a43f53eadbb699079e14'
     assert mirror['verified_bundle_id'] == 'c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0'
     assert mirror['hub_readme_sha256'] == '72de28f894a874e287a9263e2af978fe410293412853b47848879156666799a2'
     assert sha256(ROOT / 'README.md') == mirror['hub_readme_sha256']

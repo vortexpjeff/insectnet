@@ -1,0 +1,20 @@
+NOTICE — Third-Party Model & License Attribution
+
+1. Vortex Project Artifacts (CC BY-NC-SA 4.0)
+All specialist linear-head weights (JSON/NPZ), evaluation manifests,
+protocols, checksum inventories, documentation, and annotations created by
+The Vortex Project are licensed under Creative Commons Attribution-
+NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA-4.0).
+
+2. Google Perch 2.0 Backbone (Apache 2.0 — Not Redistributed)
+The Vortex Project heads operate over frozen 1,536-dimensional embeddings
+extracted using Google Perch 2.0:
+  - Checkpoint: google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1
+  - Verified model_tree_sha256:
+    3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff
+  - Preprocessing recipe: ffmpeg-mono-32khz-f32le-5s-nonoverlap-v1
+    (32 kHz mono, float32, non-overlapping 5.0 s / 160,000-sample windows)
+
+No Google Perch 2.0 weights are redistributed in this repository. Perch 2.0
+is released under the Apache License, Version 2.0. Users must obtain the
+backbone separately and comply with Apache 2.0 terms.

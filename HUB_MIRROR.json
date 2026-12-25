@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "hub_repository": "TheVortexProject/insectnet-research-0.4.0-perch2",
-  "hub_commit": "a246b9d32da9bdd8d2d3cc672d4baa2af2cea06d",
+  "hub_commit": "d7a89a95cab95a5d4404a43f53eadbb699079e14",
   "verified_bundle_id": "c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0",
   "hub_readme_sha256": "72de28f894a874e287a9263e2af978fe410293412853b47848879156666799a2",
   "verification": "full-byte mirror sync verified against Hugging Face after Zenodo DOI/citation sync",
