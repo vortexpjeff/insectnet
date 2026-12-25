@@ -15,6 +15,8 @@ tags:
 
 # InsectNet Research 0.4.0 — Perch 2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640404.svg)](https://doi.org/10.5281/zenodo.25640404)
+
 A provenance-locked binary `insect_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings.
 
 > **Status: public noncommercial research artifact; selected spring field candidate with review threshold 0.85 locked in the bundle; NOT deployed.** The live listener is unchanged and this bundle is not installed. This is not a species classifier, a calibrated probability model, or evidence of ecological occurrence without human review. The prior `insectnet-research-0.3.0-perch2` release remains a historical artifact.
@@ -217,6 +219,10 @@ No source audio is redistributed. No coordinates, private paths, uploader identi
 Machine-readable roles, rights lanes, DOIs, and row counts are in `release/dataset-citations.json`.
 
 ## Suggested citation
+
+**Concept DOI:** [10.5281/zenodo.25640404](https://doi.org/10.5281/zenodo.25640404)  
+**Version DOI:** [10.5281/zenodo.25640405](https://doi.org/10.5281/zenodo.25640405)  
+**Zenodo record:** <https://zenodo.org/record/25640405>
 
 The Vortex Project (2026). *InsectNet Research 0.4.0 — Perch 2: selected spring insect-presence specialist, threshold 0.85, not deployed* [Model]. Hugging Face. https://huggingface.co/TheVortexProject/insectnet-research-0.4.0-perch2
 

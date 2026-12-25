@@ -1,8 +1,12 @@
 {
   "schema_version": 1,
   "hub_repository": "TheVortexProject/insectnet-research-0.4.0-perch2",
-  "hub_commit": "a4dc146a513bd2a320c7572f803c614066929e9c",
+  "hub_commit": "a246b9d32da9bdd8d2d3cc672d4baa2af2cea06d",
   "verified_bundle_id": "c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0",
-  "hub_readme_sha256": "d62ce7f17c6bd7c99aa44ecdcc07bd0ba20ec85411192bcbda3028bca16ccf25",
-  "verification": "full-byte mirror sync verified against Hugging Face after InsectNet 0.4.0 Candidate E publication (threshold 0.85; not deployed)"
+  "hub_readme_sha256": "72de28f894a874e287a9263e2af978fe410293412853b47848879156666799a2",
+  "verification": "full-byte mirror sync verified against Hugging Face after Zenodo DOI/citation sync",
+  "zenodo_concept_doi": "10.5281/zenodo.25640404",
+  "zenodo_version_doi": "10.5281/zenodo.25640405",
+  "zenodo_record_id": "25640405",
+  "zenodo_record_url": "https://zenodo.org/record/25640405"
 }
