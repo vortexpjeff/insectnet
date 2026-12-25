@@ -44,9 +44,9 @@ def test_root_inventory_is_complete() -> None:
 
 def test_active_bundle_identity_and_feature_contract() -> None:
     bundle = load_bundle(ROOT / 'bundle')
-    assert bundle.bundle_id == 'ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f'
+    assert bundle.bundle_id == 'c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0'
     assert bundle.class_name == 'insect_present'
-    assert bundle.threshold == 0.9995
+    assert bundle.threshold == 0.85
     assert bundle.feature_dimension == 1536
     assert bundle.metadata['perch_model_tree_sha256'] == '3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff'
     raw, score = score_embedding(bundle, np.zeros(1536, dtype=np.float64))
@@ -62,10 +62,10 @@ def test_repository_boundary_and_cards() -> None:
     assert metadata['feature_dimension'] == 1536
     assert metadata['birdnet_relationship'] == 'separate_not_feature_source'
     assert metadata['model_family'] == 'InsectNet'
-    assert mirror['hub_repository'] == 'TheVortexProject/insectnet-research-0.3.0-perch2'
-    assert mirror['hub_commit'] == 'c025351348f2eb2e6b65b472922705c272c8b129'
-    assert mirror['verified_bundle_id'] == 'ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f'
-    assert mirror['hub_readme_sha256'] == 'c5b210593db65444629316c6d6584eea53084173ebed182ef9abcf10931bf535'
+    assert mirror['hub_repository'] == 'TheVortexProject/insectnet-research-0.4.0-perch2'
+    assert mirror['hub_commit'] == 'a4dc146a513bd2a320c7572f803c614066929e9c'
+    assert mirror['verified_bundle_id'] == 'c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0'
+    assert mirror['hub_readme_sha256'] == 'd62ce7f17c6bd7c99aa44ecdcc07bd0ba20ec85411192bcbda3028bca16ccf25'
     assert sha256(ROOT / 'README.md') == mirror['hub_readme_sha256']
     assert (ROOT / 'README.md').read_bytes() == (ROOT / 'MODEL_CARD.md').read_bytes()
     assert '# InsectNet Research 0.3.0 — Perch 2' not in (ROOT / 'README.md').read_text(encoding='utf-8')

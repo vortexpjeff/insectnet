@@ -1,42 +1,68 @@
 {
-  "bundle_files": {
-    "model_json_sha256": "cacff9ab9f91686ab30b762dbbeae0030a55354c084a35354bbf6fed572eed5a",
-    "nested_inventory_sha256": "db885a4922b97b82c80031971e9ebb2638a02bd8893f9585cbe9a019db98399b",
-    "weights_npz_sha256": "a57b8eb341cce154d27b5cbcd33100b6abcb4a989e5f5d08d59855dd588c5d58"
-  },
-  "created_at": "2026-08-08T22:48:23.173354-04:00",
+  "schema_version": 1,
+  "release_id": "insectnet-research-0.4.0-perch2",
+  "release_kind": "public_noncommercial_research_candidate_not_deployed",
+  "source_repository": "https://github.com/vortexpjeff/insectnet",
+  "hub_repository": "TheVortexProject/insectnet-research-0.4.0-perch2",
+  "created_at": "2026-12-25T19:10:04Z",
   "custody": {
     "coordinates_included": false,
-    "exact_deployed_bundle_public": true,
-    "exact_training_manifest_public": false,
-    "perch_weights_included": false,
     "private_paths_included": false,
+    "source_audio_included": false,
     "source_joblib_public": false,
     "training_audio_included": false,
-    "uploader_identities_included": false
+    "uploader_identities_included": false,
+    "exact_training_manifest_public": false,
+    "note": "Exact public JSON/NPZ bundle, sanitized summaries, and dataset-level citations are published; private audio, manifests, and joblib remain private."
   },
-  "hub_repository": "TheVortexProject/insectnet-research-0.3.0-perch2",
   "model": {
-    "bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
+    "bundle_id": "c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0",
     "class_name": "insect_present",
     "feature_dimension": 1536,
-    "field_review_threshold": 0.9995,
-    "logical_dataset_hash": "825c40602fe65611c3bef36c4fc8f7b120913b62a56728b355ccf8f775e178a5",
     "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
-    "research_threshold": 0.85,
+    "runtime_slug": "insectnet-dev3-field-probe",
+    "selected_threshold": 0.85,
+    "threshold_status": "selected spring operating point; provisional; not calibrated on prospective field block",
+    "deployment_status": "not deployed",
+    "live_listener_relationship": "unchanged; new bundle not installed",
+    "source_artifact_sha256": "5a514be04f74d4264b4a6d011a62a60bb45def6a2e31a2ac253b44a7535e6bf3",
+    "training_manifest_jsonl_sha256": "a80ca57b023b0a8b56006d90dbaca0c9343729322ca593e4d1211ffe24483462",
+    "bundle_model_json_sha256": "7a1f4fd7bc587460e7fa9e185a86bbc5d8e6d945a5eef31bb3f54fd35d2ad6a4",
+    "bundle_weights_sha256": "0238a5526579dbc2649960709b7883555229ae1b4473a0aa29294e082aba03dc"
+  },
+  "previous_release": {
+    "release_id": "insectnet-research-0.3.0-perch2",
     "runtime_slug": "insectnet-dev2-field-probe",
-    "source_artifact_sha256": "9cd5f753db357220a180ead0d13019d46f69d469898b9a88bfdb12ca38fecf14",
-    "training_manifest_jsonl_sha256": "0904e001b988d03a66c402aee884f7f6a9404240bc7f33c28fc38e2822c650ee"
+    "bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
+    "threshold": 0.9995,
+    "status": "historical"
   },
-  "release_id": "insectnet-research-0.3.0-perch2",
-  "release_kind": "public_noncommercial_exact_deployed_review_bundle",
   "rights": {
-    "core_releasable_windows": 4137,
     "license": "CC BY-NC-SA 4.0",
-    "private_training_windows": 0,
-    "research_noncommercial_windows": 1960
+    "training_audio_redistributed": false,
+    "perch_weights_included": false,
+    "rights_lane_counts": {
+      "core_releasable": 5736,
+      "research_noncommercial": 1409,
+      "private_local_research": 4431,
+      "public_cc_by_auxiliary": 199
+    }
   },
-  "schema_version": 1,
-  "source_repository": "https://github.com/vortexpjeff/insectnet",
-  "source_tag": "insectnet-research-0.3.0-perch2"
+  "benchmark_summary": {
+    "local_oof_ap": 0.912334041033678,
+    "local_oof_auc": 0.9516845463264826,
+    "local_at_0.85": {
+      "tp": 896,
+      "fp": 55,
+      "fn": 530,
+      "tn": 2950,
+      "precision": 0.9421661409043113,
+      "recall": 0.6283309957924264,
+      "fpr": 0.018302828618968387,
+      "f1": 0.7538914598233067
+    },
+    "local_insect_frog_recall_at_0.85": 0.5811001410437235,
+    "insectset_test_recall_at_0.85": 0.8389830508474576,
+    "oxfordshire_recall_at_0.85": 0.6112266112266113
+  }
 }

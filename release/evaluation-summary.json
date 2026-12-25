@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "release_id": "insectnet-research-0.4.0-perch2",
+  "status": "frozen benchmark evidence at selected threshold 0.85; not calibrated field accuracy",
+  "selected_threshold": 0.85,
+  "local_date_grouped_oof": {
+    "n": 4431,
+    "positive": 1426,
+    "negative": 3005,
+    "folds": 5,
+    "grouping": "balanced capture_date",
+    "ap": 0.912334041033678,
+    "auc": 0.9516845463264826,
+    "thresholds": {
+      "0.5": {
+        "tp": 1218,
+        "fp": 242,
+        "fn": 208,
+        "tn": 2763,
+        "precision": 0.8342465753424657,
+        "recall": 0.8541374474053296,
+        "fpr": 0.0805324459234609,
+        "f1": 0.844074844074844
+      },
+      "0.6": {
+        "tp": 1156,
+        "fp": 152,
+        "fn": 270,
+        "tn": 2853,
+        "precision": 0.8837920489296636,
+        "recall": 0.8106591865357644,
+        "fpr": 0.05058236272878536,
+        "f1": 0.8456474030724214
+      },
+      "0.7": {
+        "tp": 1084,
+        "fp": 109,
+        "fn": 342,
+        "tn": 2896,
+        "precision": 0.9086336965632859,
+        "recall": 0.7601683029453016,
+        "fpr": 0.03627287853577371,
+        "f1": 0.8277968690339825
+      },
+      "0.8": {
+        "tp": 986,
+        "fp": 78,
+        "fn": 440,
+        "tn": 2927,
+        "precision": 0.9266917293233082,
+        "recall": 0.6914446002805049,
+        "fpr": 0.0259567387687188,
+        "f1": 0.7919678714859438
+      },
+      "0.85": {
+        "tp": 896,
+        "fp": 55,
+        "fn": 530,
+        "tn": 2950,
+        "precision": 0.9421661409043113,
+        "recall": 0.6283309957924264,
+        "fpr": 0.018302828618968387,
+        "f1": 0.7538914598233067
+      },
+      "0.9": {
+        "tp": 751,
+        "fp": 37,
+        "fn": 675,
+        "tn": 2968,
+        "precision": 0.9530456852791879,
+        "recall": 0.5266479663394109,
+        "fpr": 0.012312811980033278,
+        "f1": 0.6784101174345077
+      },
+      "0.95": {
+        "tp": 516,
+        "fp": 12,
+        "fn": 910,
+        "tn": 2993,
+        "precision": 0.9772727272727273,
+        "recall": 0.36185133239831696,
+        "fpr": 0.003993344425956739,
+        "f1": 0.5281473899692938
+      }
+    },
+    "categories_at_0.85": {
+      "insect_only": {
+        "n": 494,
+        "rate": 0.8927125506072875
+      },
+      "insect_frog": {
+        "n": 709,
+        "rate": 0.5811001410437235
+      },
+      "frog_only": {
+        "n": 820,
+        "rate": 0.045121951219512194
+      },
+      "no_other_present": {
+        "n": 136,
+        "rate": 0.0661764705882353
+      },
+      "chicken_present": {
+        "n": 1055,
+        "rate": 0.005687203791469194
+      },
+      "insect_chicken": {
+        "n": 162,
+        "rate": 0.1419753086419753
+      },
+      "other_animal_present": {
+        "n": 962,
+        "rate": 0.0031185031185031187
+      },
+      "insect_other_overlap": {
+        "n": 61,
+        "rate": 0.32786885245901637
+      },
+      "frog_plus_other": {
+        "n": 32,
+        "rate": 0.0
+      }
+    },
+    "categories_at_0.7": {
+      "insect_only": {
+        "n": 494,
+        "rate": 0.9331983805668016
+      },
+      "insect_frog": {
+        "n": 709,
+        "rate": 0.7757404795486601
+      },
+      "frog_only": {
+        "n": 820,
+        "rate": 0.07804878048780488
+      },
+      "no_other_present": {
+        "n": 136,
+        "rate": 0.125
+      },
+      "chicken_present": {
+        "n": 1055,
+        "rate": 0.018957345971563982
+      },
+      "insect_chicken": {
+        "n": 162,
+        "rate": 0.2777777777777778
+      },
+      "other_animal_present": {
+        "n": 962,
+        "rate": 0.008316008316008316
+      },
+      "insect_other_overlap": {
+        "n": 61,
+        "rate": 0.45901639344262296
+      },
+      "frog_plus_other": {
+        "n": 32,
+        "rate": 0.0
+      }
+    }
+  },
+  "open_lanes_at_0.85": {
+    "insectset_validation": {
+      "n": 419,
+      "positive": 419,
+      "precision": 1.0,
+      "recall": 0.8949880668257757,
+      "fpr": null,
+      "tp": 375,
+      "fn": 44,
+      "fp": 0,
+      "tn": 0
+    },
+    "insectset_test": {
+      "n": 236,
+      "positive": 236,
+      "precision": 1.0,
+      "recall": 0.8389830508474576,
+      "fpr": null,
+      "tp": 198,
+      "fn": 38,
+      "fp": 0,
+      "tn": 0
+    },
+    "oxfordshire_locked_test": {
+      "n": 591,
+      "positive": 481,
+      "precision": 0.9966101694915255,
+      "recall": 0.6112266112266113,
+      "fpr": 0.00909090909090909,
+      "tp": 294,
+      "fn": 187,
+      "fp": 1,
+      "tn": 109
+    },
+    "inat_insecta_val_heldout": {
+      "n": 60,
+      "positive": 60,
+      "precision": 1.0,
+      "recall": 0.8666666666666667,
+      "fpr": null,
+      "tp": 52,
+      "fn": 8,
+      "fp": 0,
+      "tn": 0
+    },
+    "smartears_val": {
+      "n": 470,
+      "positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.02127659574468085,
+      "tp": 0,
+      "fn": 0,
+      "fp": 10,
+      "tn": 460
+    },
+    "smartears_test": {
+      "n": 502,
+      "positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.00597609561752988,
+      "tp": 0,
+      "fn": 0,
+      "fp": 3,
+      "tn": 499
+    },
+    "ross_val": {
+      "n": 93,
+      "positive": 0,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 93
+    },
+    "ross_test": {
+      "n": 74,
+      "positive": 0,
+      "precision": null,
+      "recall": null,
+      "fpr": 0.0,
+      "tp": 0,
+      "fn": 0,
+      "fp": 0,
+      "tn": 74
+    },
+    "inat_cat_test": {
+      "n": 26,
+      "positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "fpr": 0.038461538461538464,
+      "tp": 0,
+      "fn": 0,
+      "fp": 1,
+      "tn": 25
+    }
+  },
+  "prior_0_3_0_local_reference": {
+    "local_ap": 0.8212017639475037,
+    "local_recall_at_0.9995": 0.37166900420757365,
+    "local_precision_at_0.9995": 0.9653916211293261,
+    "note": "From separate read-only benchmark of public 0.3.0 bundle on same 4,431 local windows."
+  },
+  "candidate_selection": {
+    "selected": "E",
+    "candidates_compared": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "note": "E selected for best local AP/AUC, low local FPR, and stronger open InsectSet/Oxfordshire/SmartEars behavior; B remained higher-recall/high-FPR alternative."
+  },
+  "notes": "Local labels are confirmed archive curation decisions; local OOF is not random field validation. Open source labels are weak authorities. Threshold 0.85 is provisional."
+}

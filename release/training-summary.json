@@ -1,262 +1,169 @@
 {
-  "bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
-  "class_name": "insect_present",
-  "feature_contract": {
-    "bundle_schema_version": 1,
-    "class_name": "insect_present",
-    "event_threshold": 0.9995,
-    "feature_dimension": 1536,
-    "feature_dtype": "float64",
-    "model_slug": "insectnet-dev2-field-probe",
-    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
-    "preprocess_recipe_id": "ffmpeg-mono-32khz-f32le-5s-nonoverlap-v1",
-    "runtime_event_config": {
-      "merge_gap_samples": 0,
-      "sample_rate": 32000
-    },
-    "score_semantics": "uncalibrated_case_control_ranking_score",
-    "source_artifact_sha256": "9cd5f753db357220a180ead0d13019d46f69d469898b9a88bfdb12ca38fecf14",
-    "training_manifest_hash": "825c40602fe65611c3bef36c4fc8f7b120913b62a56728b355ccf8f775e178a5",
-    "versions": {
-      "numpy": "2.4.6",
-      "python": "3.11.15",
-      "scikit_learn": "1.8.0"
-    }
-  },
-  "grouped_metrics": {
-    "test": {
-      "macro_average_precision": 0.9407957017869505,
-      "macro_f1": 0.8750794784850512,
-      "per_class": {
-        "cicada": {
-          "average_precision": 0.9560167253803571,
-          "evaluated_samples": 598,
-          "f1": 0.8725490196078431,
-          "precision": 0.8725490196078431,
-          "recall": 0.8725490196078431,
-          "support": 102
-        },
-        "insect_present": {
-          "average_precision": 0.9689711683433123,
-          "evaluated_samples": 598,
-          "f1": 0.9186813186813186,
-          "precision": 0.954337899543379,
-          "recall": 0.885593220338983,
-          "support": 236
-        },
-        "orthoptera": {
-          "average_precision": 0.8973992116371823,
-          "evaluated_samples": 598,
-          "f1": 0.8340080971659919,
-          "precision": 0.911504424778761,
-          "recall": 0.7686567164179104,
-          "support": 134
-        }
-      },
-      "samples": 598
-    },
-    "validation": {
-      "macro_average_precision": 0.9418044200300654,
-      "macro_f1": 0.8784168127301409,
-      "per_class": {
-        "cicada": {
-          "average_precision": 0.9944732584926053,
-          "evaluated_samples": 796,
-          "f1": 0.9358752166377816,
-          "precision": 0.9642857142857143,
-          "recall": 0.9090909090909091,
-          "support": 297
-        },
-        "insect_present": {
-          "average_precision": 0.9827087863937448,
-          "evaluated_samples": 796,
-          "f1": 0.9404466501240695,
-          "precision": 0.979328165374677,
-          "recall": 0.9045346062052506,
-          "support": 419
-        },
-        "orthoptera": {
-          "average_precision": 0.8482312152038461,
-          "evaluated_samples": 796,
-          "f1": 0.7589285714285714,
-          "precision": 0.8333333333333334,
-          "recall": 0.6967213114754098,
-          "support": 122
-        }
-      },
-      "samples": 796
-    }
-  },
-  "logical_dataset_hash": "825c40602fe65611c3bef36c4fc8f7b120913b62a56728b355ccf8f775e178a5",
-  "model_family": "InsectNet",
-  "release_id": "insectnet-research-0.3.0-perch2",
-  "research_thresholds": {
-    "cicada": 0.11,
-    "insect_present": 0.85,
-    "orthoptera": 0.86
-  },
-  "retained_window_byte_audit": {
-    "hash_mismatches": 0,
-    "missing": 0,
-    "shared_unique_paths_across_active_heads": 10748
-  },
-  "rights": {
-    "core_releasable_windows": 4137,
-    "private_training_windows": 0,
-    "research_noncommercial_windows": 1960
-  },
-  "runtime_slug": "insectnet-dev2-field-probe",
-  "samples": 6097,
   "schema_version": 1,
-  "source_artifact_public": false,
-  "source_artifact_sha256": "9cd5f753db357220a180ead0d13019d46f69d469898b9a88bfdb12ca38fecf14",
+  "release_id": "insectnet-research-0.4.0-perch2",
+  "model_family": "InsectNet",
+  "version": "0.4.0",
+  "runtime_slug": "insectnet-dev3-field-probe",
+  "candidate_lineage": "InsectNet 0.4.0 Candidate E (insectnet-0.4.0-candidate-e-20261225)",
+  "class_name": "insect_present",
+  "status": "public noncommercial research release; selected spring field candidate; NOT deployed; live listener unchanged",
+  "deployment_status": "not deployed",
+  "bundle_id": "c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0",
+  "bundle_files": {
+    "model_json_sha256": "7a1f4fd7bc587460e7fa9e185a86bbc5d8e6d945a5eef31bb3f54fd35d2ad6a4",
+    "weights_npz_sha256": "0238a5526579dbc2649960709b7883555229ae1b4473a0aa29294e082aba03dc",
+    "nested_inventory_sha256": "dbfcf0b1419982309418e1a0820856a08effa34e8f79eb579dfa4b9f60df33a1"
+  },
+  "threshold": 0.85,
+  "threshold_policy": "0.85 selected from local OOF and open-lane threshold benchmark; provisional; no prospective field block",
+  "samples": 11775,
+  "positive": 4139,
+  "negative": 7636,
+  "model_C": 10.0,
+  "local_training_rows": 4431,
+  "local_positive_rows": 1426,
+  "local_negative_rows": 3005,
+  "local_base_positive_rows": 0,
+  "open_inat_insecta_rows": 239,
+  "extra_open_negative_rows": 2402,
   "source_summary": [
     {
-      "dataset": "esc50",
-      "explicit_or_declared_negative": 1960,
-      "groups": 1498,
-      "label_authorities": {
-        "dataset_category_label": 1960
-      },
-      "partitions": {
-        "test": 281,
-        "train": 1409,
-        "validation": 270
-      },
+      "id": "esc50",
+      "name": "ESC-50",
+      "rows": 1409,
       "positive": 0,
-      "recordings": 1960,
-      "rights_lanes": {
-        "research_noncommercial": 1960
-      },
-      "rows": 1960,
-      "source_locator_field_coverage": {},
-      "unknown": 0
+      "negative": 1409,
+      "rights_lane": "research_noncommercial",
+      "role": "Environmental/animal-sound negatives; official source groups preserved."
     },
     {
-      "dataset": "inat-cat-negatives",
-      "explicit_or_declared_negative": 26,
-      "groups": 26,
-      "label_authorities": {
-        "source_taxon_negative_for_insect_targets": 26
-      },
-      "partitions": {
-        "test": 5,
-        "train": 18,
-        "validation": 3
-      },
-      "positive": 0,
-      "recordings": 26,
-      "rights_lanes": {
-        "core_releasable": 26
-      },
-      "rows": 26,
-      "source_locator_field_coverage": {},
-      "unknown": 0
+      "id": "insectset459",
+      "name": "InsectSet459",
+      "rows": 1441,
+      "positive": 1441,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "role": "Insect acoustic positives (Orthoptera/Cicadidae) from the grouped training partition; validation/test retained as held-out evaluation."
     },
     {
-      "dataset": "inat-chicken-negatives",
-      "explicit_or_declared_negative": 42,
-      "groups": 30,
-      "label_authorities": {
-        "source_taxon_weak_label": 42
-      },
-      "partitions": {
-        "test": 2,
-        "train": 29,
-        "validation": 11
-      },
-      "positive": 0,
-      "recordings": 42,
-      "rights_lanes": {
-        "core_releasable": 42
-      },
-      "rows": 42,
-      "source_locator_field_coverage": {},
-      "unknown": 0
-    },
-    {
-      "dataset": "insectset459",
-      "explicit_or_declared_negative": 0,
-      "groups": 334,
-      "label_authorities": {
-        "source_weak_label": 2096
-      },
-      "partitions": {
-        "test": 236,
-        "train": 1441,
-        "validation": 419
-      },
-      "positive": 2096,
-      "recordings": 2096,
-      "rights_lanes": {
-        "core_releasable": 2096
-      },
-      "rows": 2096,
-      "source_locator_field_coverage": {},
-      "unknown": 0
-    },
-    {
-      "dataset": "oxfordshire-full-train",
-      "explicit_or_declared_negative": 623,
-      "groups": 76,
-      "label_authorities": {
-        "expert_temporal_annotation_overlap": 1656
-      },
-      "partitions": {
-        "train": 1656
-      },
-      "positive": 1033,
-      "recordings": 552,
-      "rights_lanes": {
-        "core_releasable": 1656
-      },
+      "id": "oxfordshire-pam",
+      "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
       "rows": 1656,
-      "source_locator_field_coverage": {
-        "doi": 1656,
-        "license": 1656,
-        "source_member": 1656
-      },
-      "unknown": 0
+      "positive": 1033,
+      "negative": 623,
+      "rights_lane": "core_releasable",
+      "role": "Field Orthoptera/background train windows with expert temporal-overlap annotations; locked test sites retained as external challenge."
     },
     {
-      "dataset": "ross308-negatives",
-      "explicit_or_declared_negative": 317,
-      "groups": 14,
-      "label_authorities": {
-        "bundled_readme_environment_label": 59,
-        "manual_temporal_annotation": 258
-      },
-      "partitions": {
-        "test": 74,
-        "train": 150,
-        "validation": 93
-      },
+      "id": "ross308",
+      "name": "Ross-308 broiler vocalization dataset",
+      "rows": 150,
       "positive": 0,
-      "recordings": 26,
-      "rights_lanes": {
-        "core_releasable": 317
-      },
-      "rows": 317,
-      "source_locator_field_coverage": {},
-      "unknown": 0
+      "negative": 150,
+      "rights_lane": "core_releasable",
+      "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+      "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record."
+    },
+    {
+      "id": "inat-cat-negatives",
+      "name": "iNaturalist domestic cat sound negatives",
+      "rows": 18,
+      "positive": 0,
+      "negative": 18,
+      "rights_lane": "core_releasable",
+      "role": "Domestic cat sound negatives; source-taxon weak label; training partition only."
+    },
+    {
+      "id": "inat-chicken-negatives",
+      "name": "iNaturalist domestic chicken sound negatives",
+      "rows": 29,
+      "positive": 0,
+      "negative": 29,
+      "rights_lane": "core_releasable",
+      "role": "Domestic chicken sound negatives; source-taxon weak label; training partition only."
+    },
+    {
+      "id": "global-inat-insecta",
+      "name": "iNaturalist global Insecta training tranche (2026-12-25)",
+      "rows": 239,
+      "positive": 239,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "role": "Species-balanced global insect positives (120 training species; 60 validation clips/30 held-out species evaluated only)."
+    },
+    {
+      "id": "smartears",
+      "name": "SmartEars poultry respiratory dataset",
+      "rows": 2028,
+      "positive": 0,
+      "negative": 2028,
+      "rights_lane": "core_releasable",
+      "role": "Chicken-bearing and no-chicken farm-audio negatives; training partition only."
+    },
+    {
+      "id": "laying-hen",
+      "name": "Vocalization Patterns in Laying Hens",
+      "rows": 96,
+      "positive": 0,
+      "negative": 96,
+      "rights_lane": "core_releasable",
+      "role": "Laying-hen control audio negatives; training partition only; experimental stress-context labels are provenance only."
+    },
+    {
+      "id": "poultry-health",
+      "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+      "rows": 79,
+      "positive": 0,
+      "negative": 79,
+      "rights_lane": "core_releasable",
+      "role": "Poultry/ambient audio negatives; training partition only; candidate-negative noise not human-reviewed for insect absence."
+    },
+    {
+      "id": "zenodo-14636641",
+      "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+      "rows": 199,
+      "positive": 0,
+      "negative": 199,
+      "rights_lane": "public_cc_by_auxiliary",
+      "role": "Declared other-animal/other-ungulate negatives; source context is provenance only."
+    },
+    {
+      "id": "private-local-research",
+      "name": "Private local acoustic research collection; location withheld",
+      "rows": 4431,
+      "positive": 1426,
+      "negative": 3005,
+      "rights_lane": "private_local_research",
+      "role": "Local confirmed insect-positive rows and local hard negatives: frog-only 852, chicken-present 1055, other-animal 962, no-other-head 136; date-grouped OOF benchmark and final fit.",
+      "note": "No audio, coordinates, private paths, or private observation locations are published. Local positives are concentrated Jul\u2013Oct 2026; no positive windows in Nov/Dec."
+    },
+    {
+      "id": "perch2-backbone",
+      "name": "Perch 2.0 frozen feature backbone",
+      "rows": 0,
+      "positive": 0,
+      "negative": 0,
+      "rights_lane": "external_dependency_not_redistributed",
+      "role": "External frozen feature backbone; weights are not included in this release."
     }
   ],
-  "split_audit": {
-    "duplicate_window_ids": 0,
-    "groups_crossing_partitions": 0,
-    "missing_required_fields": 0,
-    "recordings_crossing_partitions": 0
+  "rights": {
+    "core_releasable": 5736,
+    "research_noncommercial": 1409,
+    "private_local_research": 4431,
+    "public_cc_by_auxiliary": 199
   },
-  "training_manifest_jsonl_sha256": "0904e001b988d03a66c402aee884f7f6a9404240bc7f33c28fc38e2822c650ee",
+  "source_artifact_sha256": "5a514be04f74d4264b4a6d011a62a60bb45def6a2e31a2ac253b44a7535e6bf3",
+  "source_artifact_public": false,
+  "training_manifest_jsonl_sha256": "a80ca57b023b0a8b56006d90dbaca0c9343729322ca593e4d1211ffe24483462",
   "training_manifest_public": false,
-  "training_source_state": {
-    "changed_paths": [
-      "scripts/train_perch_candidate.py",
-      "src/insectnet/candidate.py",
-      "tests/test_candidate.py"
-    ],
-    "dirty": true,
-    "git_commit": "16c71e04ea8b9c34dec79df55f7fb8552af5dfd5",
-    "limitation": "Exact trained and data bytes survive; the clean commit alone does not reconstruct the historical dirty trainer source state."
-  }
+  "training_manifest_note": "Exact row-level manifest is retained privately and hashed by SHA-256; no private paths or rows are redistributed in the public release.",
+  "safe_bundle_vs_joblib_max_abs_score_diff": 0.0,
+  "caveats": [
+    "Local OOF labels are human-confirmed but candidate-enriched archival review rows; not a random field sample.",
+    "Local positives occur Jul\u2013Oct 2026; Nov/Dec have no positive windows; seasonal/future shift is not validated.",
+    "Threshold 0.85 was selected from frozen local/OOF and open-lane sweeps; no prospective field block was completed and the model is not deployed.",
+    "Global iNaturalist Insecta tranche has 150 species; species names overlap InsectSet459 for 72 species with different recordings.",
+    "Public open negatives are weak-absence/control authorities; not expert insect-absence truth."
+  ]
 }

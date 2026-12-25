@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "hub_repository": "TheVortexProject/insectnet-research-0.3.0-perch2",
-  "hub_commit": "c025351348f2eb2e6b65b472922705c272c8b129",
-  "verified_bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
-  "hub_readme_sha256": "c5b210593db65444629316c6d6584eea53084173ebed182ef9abcf10931bf535",
-  "verification": "full-byte mirror sync verified against Hugging Face after adding standardized dataset citation ledger"
+  "hub_repository": "TheVortexProject/insectnet-research-0.4.0-perch2",
+  "hub_commit": "a4dc146a513bd2a320c7572f803c614066929e9c",
+  "verified_bundle_id": "c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0",
+  "hub_readme_sha256": "d62ce7f17c6bd7c99aa44ecdcc07bd0ba20ec85411192bcbda3028bca16ccf25",
+  "verification": "full-byte mirror sync verified against Hugging Face after InsectNet 0.4.0 Candidate E publication (threshold 0.85; not deployed)"
 }
