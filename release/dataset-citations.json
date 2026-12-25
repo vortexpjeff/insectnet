@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "release_id": "insectnet-research-0.3.0-perch2",
+  "note": "Dataset-level citation and rights ledger. Counts match the retained release training summary; public source labels are provenance, not field-occurrence truth.",
+  "sources": [
+    {
+      "id": "esc50",
+      "name": "ESC-50",
+      "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015–1018). ACM. https://doi.org/10.1145/2733373.2806390",
+      "doi": "10.1145/2733373.2806390",
+      "license": "CC BY-NC 3.0",
+      "url": "https://github.com/karolpiczak/ESC-50",
+      "rights_lane": "research_noncommercial",
+      "role": "Environmental and animal-sound negatives; official folds and source-file groups preserved.",
+      "rows_in_training": 1960,
+      "positive": 0,
+      "negative": 1960
+    },
+    {
+      "id": "insectset459",
+      "name": "InsectSet459",
+      "role": "Insect acoustic positives (Orthoptera and Cicadidae) for the broad insect_present head; source groups preserved.",
+      "citation": "Faiß, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+      "doi": "10.5281/zenodo.18554693",
+      "license": "CC BY 4.0; source items CC0–CC BY",
+      "url": "https://doi.org/10.5281/zenodo.18554693",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 2096,
+      "positive": 2096,
+      "negative": 0
+    },
+    {
+      "id": "oxfordshire-full-train",
+      "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+      "role": "Field Orthoptera/background training windows with expert temporal-overlap annotations; locked sites retained as an external challenge.",
+      "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+      "doi": "10.5281/zenodo.20625750",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.20625750",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 1656,
+      "positive": 1033,
+      "negative": 623
+    },
+    {
+      "id": "ross308-negatives",
+      "name": "Ross-308 broiler vocalization dataset",
+      "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+      "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+      "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+      "doi": "10.34810/DATA3437",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.34810/DATA3437",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 317,
+      "positive": 0,
+      "negative": 317
+    },
+    {
+      "id": "inat-cat-negatives",
+      "name": "iNaturalist domestic cat sound negatives",
+      "role": "Domestic cat sound negatives; source-taxon weak label, CC0/CC BY only.",
+      "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; per-sound-object licenses CC0 or CC BY only. Snapshot 2026-07-15, domestic cat.",
+      "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+      "url": "https://www.inaturalist.org",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 26,
+      "positive": 0,
+      "negative": 26
+    },
+    {
+      "id": "inat-chicken-negatives",
+      "name": "iNaturalist domestic chicken sound negatives",
+      "role": "Domestic chicken sound negatives; source-taxon weak label, CC0/CC BY only.",
+      "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; per-sound-object licenses CC0 or CC BY only. Snapshot 2026-07-15, domestic chicken.",
+      "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+      "url": "https://www.inaturalist.org",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 42,
+      "positive": 0,
+      "negative": 42
+    },
+    {
+      "id": "perch2-backbone",
+      "name": "Perch 2.0 frozen feature backbone",
+      "role": "External frozen feature backbone; weights are not included in this release.",
+      "citation": "van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+      "license": "Not redistributed; see upstream Google Research model terms",
+      "url": "https://arxiv.org/abs/2508.04665",
+      "rights_lane": "external_dependency_not_redistributed",
+      "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+    }
+  ]
+}
